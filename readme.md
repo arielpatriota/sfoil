@@ -8,7 +8,7 @@ SFOIL is an advanced 64-bit aerodynamic analysis and design system for airfoils,
 *   **Compiler Optimization:** Built using high-performance compiler flags (`-O3 -march=native`), unlocking advanced instruction sets specific to your CPU.
 *   **Professional Deployment:** Includes a fully custom Windows Installer (`.msi`) generated via WiX Toolset, embedding automated environmental variable settings (`PATH`) for global terminal execution.
 *   **Self-Contained Portability:** Bundles all required runtime dependencies (`libgfortran`, `libquadmath`), ensuring out-of-the-box functionality on clean Windows machines.
-*   **Isolated Workspace:** Defaults installation to `C:\xfoil\` to circumvent restrictive Windows User Account Control (UAC) permissions, allowing researchers to smoothly import and export custom `.dat` geometry coordinates and polar data.
+*   **Isolated Workspace:** Defaults installation to `C:\sfoil\` to circumvent restrictive Windows User Account Control (UAC) permissions, allowing researchers to smoothly import and export custom `.dat` geometry coordinates and polar data.
 
 ## 📦 Installation
 
