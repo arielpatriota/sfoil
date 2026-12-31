@@ -40,7 +40,7 @@ make msi
 
 ## 📄 License
 
-SFOIL is open-source software licensed under the **GNU General Public License v3 (GPLv3)**. Please check the `doc/license.rtf` file inside the installation directory for full terms and conditions.
+SFOIL is open-source software licensed under the **GNU General Public License v3 (GPLv3)**. Please check the `src/license.rtf` file inside the installation directory for full terms and conditions.
 
 ---
 *Developed by Ariel Patriota (2026).*
